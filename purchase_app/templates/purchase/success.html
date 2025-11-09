@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}پرداخت موفق{% endblock %}
+{% block content %}
+<h1>پرداخت موفق</h1>
+<p>سفارش شماره {{ order.id }} ثبت شد.</p>
+<p><a href="{% url 'purchase:plans' %}">بازگشت به طرح‌ها</a></p>
+{% endblock %}

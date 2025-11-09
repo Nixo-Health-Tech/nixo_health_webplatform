@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}خانه | Health WebPlatform{% endblock %}
+{% block content %}
+<main aria-labelledby="hero-title">
+  <header>
+    <h1 id="hero-title">مدیریت سلامت، ساده و خصوصی</h1>
+    <p>پرونده الکترونیک سلامت (EMR) شخصی، مدل‌های هوش مصنوعی، غربالگری‌ها و چت‌بات—همه در یک پلتفرم.</p>
+  </header>
+  <section aria-labelledby="quick-actions">
+    <h2 id="quick-actions">شروع سریع</h2>
+    <ul>
+      <li><a href="/emr/patients/">باز کردن پرونده‌ها (EMR)</a></li>
+      <li><a href="/chat/">چت‌بات سلامت</a></li>
+      <li><a href="/models/">مدل‌های هوش مصنوعی</a></li>
+      <li><a href="/purchase/">طرح‌ها و خرید</a></li>
+    </ul>
+  </section>
+  <section aria-labelledby="features">
+    <h2 id="features">ویژگی‌ها</h2>
+    <ul>
+      <li>EMR خصوصی: بارگذاری مدارک، آزمایش‌ها و گزارش‌ها</li>
+      <li>مدل‌های تشخیصی: تحلیل عکس قفسه سینه و … (پرداخت به ازای هر مورد)</li>
+      <li>غربالگری سرطان پستان: ارزیابی موردی (پرداخت به ازای هر پرونده)</li>
+      <li>گزارش‌ها: CPP چاپی و بسته بیمار (PDF/HTML)</li>
+      <li>چت‌بات ماهانه: راهنمایی آموزشی مبتنی بر مدارک</li>
+    </ul>
+  </section>
+  <section aria-labelledby="cta">
+    <h2 id="cta">همین حالا امتحان کنید</h2>
+    <p><a href="/purchase/">مشاهده طرح‌ها و خرید</a></p>
+  </section>
+</main>
+{% endblock %}

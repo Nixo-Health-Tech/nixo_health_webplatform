@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}لغو اشتراک{% endblock %}
+{% block content %}
+<h1>لغو اشتراک</h1>
+<p>اشتراک <strong>{{ sub.price.product.name }}</strong> در پایان دوره جاری لغو خواهد شد.</p>
+<form method="post">{% csrf_token %}
+  <button type="submit">تأیید</button>
+</form>
+{% endblock %}

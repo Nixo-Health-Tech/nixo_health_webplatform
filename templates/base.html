@@ -1,0 +1,85 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="{{ request.LANGUAGE_CODE|default:'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% block title %}پلتفرم سلامت نسل آینده{% endblock %}</title>
+  {% block head_css %}{% endblock %}
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+
+  {# --- Safe URL reverses with fallbacks (no leading underscores) --- #}
+  {% url 'home:home' as home_url %}
+  {% url 'emr:entry' as emr_url %}
+  {% url 'ai_models:catalog' as models_url %}
+  {% url 'chatbot:chat' as chat_url %}
+  {% url 'breast:dashboard' as screening_url %}
+  {% url 'purchase:plans' as purchase_url %}
+  {% url 'contact:contact' as contact_url %}
+  {% url 'about:about' as about_url %}
+  {% url 'login:login' as login_url %}
+  {% url 'login:register' as register_url %}
+  {% url 'login:logout' as logout_url %}
+  
+  <header role="banner">
+    <div>
+      <a href="{{ home_url|default:'/' }}" aria-label="Home"><strong>پلتفرم سلامت نسل آینده</strong></a>
+    </div>
+  
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="{{ home_url|default:'/' }}">خانه</a></li>
+        <li><a href="{{ emr_url|default:'/emr/' }}">پرونده الکترونیک</a></li>
+        <li><a href="{{ models_url|default:'/models/' }}">مدل‌های هوش مصنوعی</a></li>
+        <li><a href="{{ chat_url|default:'/chat/' }}">چت‌بات</a></li>
+        <li><a href="{{ screening_url|default:'/screening/breast/' }}">غربالگری</a></li>
+        <li><a href="{{ purchase_url|default:'/purchase/' }}">خرید پلن</a></li>
+        <li><a href="{{ contact_url|default:'/contact/' }}">ارتباط با ما</a></li>
+        <li><a href="{{ about_url|default:'/about/' }}">درباره ما</a></li>
+      </ul>
+  
+      <div>
+        {% if request.user.is_authenticated %}
+          <span>سلام، {{ request.user.full_name|default:request.user.phone_number }}</span>
+          <a href="{{ logout_url|default:'/login/logout/' }}">خروج</a>
+        {% else %}
+          {# add ?next= so user returns to current page after login/register #}
+          {% with current=request.get_full_path|default:request.path %}
+            <a href="{{ login_url|default:'/login/signin/' }}?next={{ current|urlencode }}">ورود</a>
+            <a href="{{ register_url|default:'/login/register/' }}?next={{ current|urlencode }}">ثبت‌نام</a>
+          {% endwith %}
+        {% endif %}
+      </div>
+    </nav>
+  </header>
+
+  {% if messages %}
+  <section aria-label="Notifications">
+    <ul id="messages">
+      {% for message in messages %}<li>{{ message }}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <nav aria-label="Breadcrumb">
+    {% block breadcrumb %}{% endblock %}
+  </nav>
+
+  <main id="main" role="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; <span id="year"></span> پلتفرم سلامت نسل آینده</p>
+  </footer>
+
+  <script>
+    (function(){var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();})();
+  </script>
+  {% block body_scripts %}{% endblock %}
+</body>
+</html>
