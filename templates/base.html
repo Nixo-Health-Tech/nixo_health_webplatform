@@ -54,8 +54,9 @@
     {% url 'login:logout' as logout_url %}
 
     <!-- Navigation (از Pavo، ولی وصل شده به URLهای تو) -->
-    <nav class="navbar fixed-top">
-        <div class="container sm:px-4 lg:px-8 flex flex-wrap items-center justify-between lg:flex-nowrap">
+   <nav class="navbar navbar-pavo fixed-top">
+    <div class="container sm:px-4 md:px-8 flex flex-wrap items-center justify-between md:flex-nowrap">
+
 
             <!-- Logo -->
             <a class="inline-block mr-4 py-0.5 text-xl whitespace-nowrap hover:no-underline focus:no-underline"
@@ -71,7 +72,7 @@
 
             <!-- Menu -->
             <div class="navbar-collapse offcanvas-collapse lg:flex lg:flex-grow lg:items-center" id="navbarsExampleDefault">
-                <ul class="pl-0 mt-3 mb-2 ml-auto flex flex-col list-none lg:mt-0 lg:mb-0 lg:flex-row">
+                <ul class="menu-rtl pl-0 mt-3 mb-2 ml-auto flex flex-col list-none lg:mt-0 lg:mb-0 lg:flex-row">
 
                     <li>
                         <a class="nav-link page-scroll" href="{{ home_url|default:'/' }}">خانه</a>

@@ -1217,3 +1217,15 @@ a:hover.back-to-top {
     /* end of extra pages */
 }
 /* end of min-width 1200px */
+
+
+ .navbar .menu-rtl {
+        direction: rtl;
+        text-align: right;
+    }
+
+    /* فاصله liها با هم (راست به چپ) */
+    .navbar .menu-rtl li {
+        margin-right: 0;
+        margin-left: 0.6rem; /* اگر زیاد بود کنش کن مثلاً 0.75rem */
+    }
