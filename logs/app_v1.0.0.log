@@ -2802,3 +2802,724 @@ TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contr
 [2025-10-22 18:36:34,200] INFO django.utils.autoreload D:\health_webplatform\emr_app\views\portal.py changed, reloading.
 [2025-10-22 18:36:34,972] INFO django.utils.autoreload Watching for file changes with StatReloader
 [2025-10-22 18:36:37,097] INFO django.server "GET /models/ HTTP/1.1" 200 1880
+[2025-11-13 11:28:40,454] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:30:53,618] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:32:48,285] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:33:41,441] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:33:42,050] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:33:45,804] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:33:46,453] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:37:25,379] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:37:46,731] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:38:38,649] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:39:12,586] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:40:16,458] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:40:17,093] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:40:54,724] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:40:55,227] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:41:18,354] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:41:18,858] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:41:38,110] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:41:38,629] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:41:56,578] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:41:57,078] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:42:12,052] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:42:19,532] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:42:20,017] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:42:33,807] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:42:34,284] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:42:45,185] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:43:06,115] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:43:06,604] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:43:43,162] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:43:43,680] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:43:56,094] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:44:08,752] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 11:44:09,251] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:46:13,557] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\views.py changed, reloading.
+[2025-11-13 11:46:14,069] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-13 11:46:33,997] INFO django.server "GET / HTTP/1.1" 200 3166
+[2025-11-13 11:46:34,038] WARNING django.request Not Found: /favicon.ico
+[2025-11-13 11:46:34,038] WARNING django.server "GET /favicon.ico HTTP/1.1" 404 3990
+[2025-11-13 12:03:43,969] INFO django.server "GET / HTTP/1.1" 200 12216
+[2025-11-13 12:03:43,986] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:03:43,986] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,986] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,990] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,992] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,993] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,996] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:03:43,998] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:04:12,800] INFO django.server "GET / HTTP/1.1" 200 12216
+[2025-11-13 12:04:12,816] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,818] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:04:12,818] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,822] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,822] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,823] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,827] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:12,828] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:04:14,892] INFO django.server "GET / HTTP/1.1" 200 12216
+[2025-11-13 12:04:14,903] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:04:14,906] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,908] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,912] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,913] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,920] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,920] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:04:14,920] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:04:14,925] WARNING django.request Not Found: /favicon.ico
+[2025-11-13 12:04:14,925] WARNING django.server "GET /favicon.ico HTTP/1.1" 404 3990
+[2025-11-13 12:05:33,527] INFO django.server "GET / HTTP/1.1" 200 12534
+[2025-11-13 12:05:33,548] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-13 12:05:33,555] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:05:33,559] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,560] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,570] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,570] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,571] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,574] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:05:33,577] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:05:33,626] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:05:33,627] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:05:33,628] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:05:37,184] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:05:37,208] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:05:37,212] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:05:37,216] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:08:08,026] INFO django.server "GET / HTTP/1.1" 200 12534
+[2025-11-13 12:08:08,040] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:08:08,047] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,049] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,049] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,049] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,053] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,053] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,055] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:08:08,397] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:08:08,401] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:08:08,405] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:14:38,024] INFO django.server "GET / HTTP/1.1" 200 17794
+[2025-11-13 12:14:38,040] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:14:38,040] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:14:38,043] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,045] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,045] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,050] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:14:38,051] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:14:38,054] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:14:38,054] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,054] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:14:38,057] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,059] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:14:38,059] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:14:38,061] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:14:38,953] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:14:39,001] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:14:39,004] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:14:39,019] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:14:39,019] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:14:39,025] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:14:39,025] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:14:39,957] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:14:55,818] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:15:22,450] INFO django.server "GET /purchase/ HTTP/1.1" 200 7968
+[2025-11-13 12:15:22,462] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:15:22,481] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:15:22,482] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:15:22,488] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:15:22,488] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:15:22,496] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:15:22,496] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:15:32,526] INFO django.server "GET /about/ HTTP/1.1" 200 11979
+[2025-11-13 12:15:32,537] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:15:32,556] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:15:32,556] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:15:32,563] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:15:32,563] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:15:32,569] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:15:32,569] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,124] INFO django.server "GET / HTTP/1.1" 200 17803
+[2025-11-13 12:17:09,142] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:17:09,144] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,145] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,147] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:17:09,149] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,151] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,155] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,155] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,155] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:17:09,769] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:17:09,776] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:17:09,776] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:17:09,782] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:17:09,782] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:17:09,789] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:17:09,789] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,741] INFO django.server "GET / HTTP/1.1" 200 17803
+[2025-11-13 12:17:11,758] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:17:11,762] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:17:11,769] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,772] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,772] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,773] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,778] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,780] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:17:11,783] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:17:11,783] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,786] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:17:11,793] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:17:11,793] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:17:11,800] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:17:11,800] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,596] INFO django.server "GET / HTTP/1.1" 200 17803
+[2025-11-13 12:17:13,612] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:17:13,614] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:17:13,614] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:17:13,617] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:17:13,617] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:17:13,621] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:17:13,621] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,625] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,628] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,628] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:17:13,630] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:17:13,630] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:17:13,633] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:17:13,634] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,638] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,638] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:13,640] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:17:13,640] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:17:15,127] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:17:15,128] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:17:15,128] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:17:15,137] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:17:15,137] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:17:15,143] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:17:15,143] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:17:15,523] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:17:35,974] INFO django.server "GET / HTTP/1.1" 200 17794
+[2025-11-13 12:17:35,988] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:17:35,988] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:17:36,008] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,008] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,010] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,012] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,014] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,014] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,016] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:17:36,023] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:17:36,030] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:17:36,032] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:17:36,037] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,038] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:17:36,045] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:17:36,045] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:17:38,131] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:18:26,937] INFO django.server "GET / HTTP/1.1" 200 17794
+[2025-11-13 12:18:26,956] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:18:26,960] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,960] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:18:26,960] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,961] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,965] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,967] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,969] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:18:26,970] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:18:27,514] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:18:27,514] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:18:27,522] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:18:27,522] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:18:27,532] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:18:27,532] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:20:38,228] INFO django.server "GET / HTTP/1.1" 200 17794
+[2025-11-13 12:20:38,248] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:20:38,251] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,251] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,251] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:20:38,254] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,254] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,259] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,261] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:38,261] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:20:39,101] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:20:39,102] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:20:39,108] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:20:39,108] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:20:39,115] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:20:39,115] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,912] INFO django.server "GET / HTTP/1.1" 200 17794
+[2025-11-13 12:20:43,931] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:20:43,931] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:20:43,931] WARNING django.server "GET /static/images/logo.svg HTTP/1.1" 404 1859
+[2025-11-13 12:20:43,933] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:20:43,934] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:20:43,937] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:20:43,938] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,942] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,942] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,944] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:20:43,945] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:20:43,946] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:20:43,953] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,954] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,954] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:20:43,956] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:20:43,956] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:20:43,956] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:20:45,823] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:20:45,824] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:20:45,824] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:20:45,842] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:20:45,842] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:20:45,852] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:20:45,853] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:20:46,305] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:21:17,186] INFO django.server "GET / HTTP/1.1" 200 17791
+[2025-11-13 12:21:17,194] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:21:17,199] WARNING django.server "GET /static/images/header-smartphone.png HTTP/1.1" 404 1898
+[2025-11-13 12:21:17,215] WARNING django.server "GET /static/images/features-icon-1.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,216] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,216] WARNING django.server "GET /static/images/features-icon-2.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,216] WARNING django.server "GET /static/images/features-icon-4.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,216] WARNING django.server "GET /static/images/features-icon-3.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,221] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,223] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:21:17,224] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:21:17,226] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:21:17,233] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:21:17,233] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:21:17,239] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:21:17,239] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:22:13,711] INFO django.server "GET / HTTP/1.1" 200 17776
+[2025-11-13 12:22:13,723] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:22:13,725] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:22:13,725] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:22:13,725] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:22:13,725] WARNING django.server "GET /static/images/features-icon-5.svg HTTP/1.1" 404 1892
+[2025-11-13 12:22:13,725] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:22:13,731] WARNING django.server "GET /static/images/features-icon-6.svg HTTP/1.1" 404 1892
+[2025-11-13 12:22:13,733] WARNING django.server "GET /static/images/conclusion-smartphone.png HTTP/1.1" 404 1910
+[2025-11-13 12:22:14,345] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:22:14,345] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:22:14,353] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:22:14,353] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:22:14,372] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:22:14,372] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:22:15,779] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:22:38,864] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:22:38,877] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:22:38,878] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:22:38,878] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:22:38,886] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:22:38,886] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:22:38,891] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:22:38,892] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:22:38,898] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:22:38,899] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:26:03,966] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:26:04,791] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:26:04,806] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:26:04,806] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:26:04,814] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:26:04,814] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:26:04,820] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:26:04,820] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:26:05,862] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:29:26,032] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:29:26,719] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:29:26,720] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:29:26,731] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:29:26,731] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:29:26,741] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:29:26,741] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:29:28,599] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:29:28,612] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:29:28,612] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:29:28,612] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26979
+[2025-11-13 12:29:28,613] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:29:28,616] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:29:28,616] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:29:28,617] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:29:28,618] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:29:28,619] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:29:28,620] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:29:28,622] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:29:28,624] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:29:28,625] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:29:28,626] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:29:28,627] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:29:28,628] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:29:28,630] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:29:28,631] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:29:30,438] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:29:30,438] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:29:30,438] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:29:30,455] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:29:30,456] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:29:30,461] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:29:30,462] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:29:30,864] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:31:22,087] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:31:22,098] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26978
+[2025-11-13 12:31:22,876] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:31:22,882] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:31:22,883] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:31:22,893] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:31:22,893] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:31:22,899] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:31:22,899] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:31:24,670] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:31:24,680] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:31:24,684] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:31:24,684] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:31:24,684] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26978
+[2025-11-13 12:31:24,684] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:31:24,685] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:31:24,686] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:31:24,686] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:31:24,687] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:31:24,692] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:31:24,693] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:31:24,695] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:31:24,696] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:31:24,696] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:31:24,697] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:31:24,698] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:31:24,699] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:31:24,700] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:31:26,384] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:31:26,384] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:31:26,384] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:31:26,390] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:31:26,391] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:31:26,395] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:31:26,397] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:31:26,817] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:31:29,167] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:31:31,253] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:31:31,265] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-13 12:31:31,278] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:31:31,278] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:31:31,290] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:31:31,291] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:31:31,297] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:31:31,297] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:34:14,260] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:34:14,272] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:34:14,899] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:34:14,906] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:34:14,906] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:34:14,916] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:34:14,917] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:34:14,923] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:34:14,923] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:40:58,962] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:40:58,975] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-13 12:40:59,786] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:40:59,794] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:40:59,794] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:40:59,812] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:40:59,812] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:40:59,818] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:40:59,818] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:41:39,938] INFO django.server "GET / HTTP/1.1" 200 17771
+[2025-11-13 12:41:39,961] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:41:39,961] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:41:39,967] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:41:39,968] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:41:39,974] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:41:39,974] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:41:42,659] INFO django.server "GET / HTTP/1.1" 200 17771
+[2025-11-13 12:41:42,668] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:41:42,673] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:41:42,674] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:41:42,674] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:41:42,675] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:41:42,675] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:41:42,676] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:41:42,677] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:41:42,677] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:41:42,677] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:41:42,679] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:41:42,679] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:41:42,682] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:41:42,683] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:41:42,683] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:41:42,683] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:41:42,685] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:41:42,685] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:41:47,026] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:41:47,026] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:41:47,027] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:41:47,033] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:41:47,033] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:41:47,039] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:41:47,039] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:41:47,774] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:42:11,319] INFO django.server "GET / HTTP/1.1" 200 17775
+[2025-11-13 12:42:11,392] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:42:11,395] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:42:11,398] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:42:11,402] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:42:11,404] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:42:11,406] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:42:11,408] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:42:14,762] INFO django.server "GET / HTTP/1.1" 200 17775
+[2025-11-13 12:42:14,774] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:42:14,774] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:42:14,774] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:42:14,775] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:42:14,775] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:42:14,776] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:42:14,777] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:42:14,778] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:42:14,780] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:42:14,780] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:42:14,783] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:42:14,783] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:42:14,783] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:42:14,783] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:42:14,785] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:42:14,785] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:42:14,786] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:42:14,788] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:42:16,138] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:42:16,138] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:42:16,138] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:42:16,147] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:42:16,147] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:42:16,153] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:42:16,154] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:42:16,711] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:42:19,077] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:46:10,767] ERROR django.request Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'static'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\home_app\views.py", line 4, in home_view
+    return render(request, "home.html")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 567, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 32: 'static', expected 'endblock'. Did you forget to register or load this tag?
+[2025-11-13 12:46:10,772] ERROR django.server "GET / HTTP/1.1" 500 186847
+[2025-11-13 12:46:10,828] WARNING django.request Not Found: /favicon.ico
+[2025-11-13 12:46:10,828] WARNING django.server "GET /favicon.ico HTTP/1.1" 404 3990
+[2025-11-13 12:46:11,563] ERROR django.request Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'static'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\home_app\views.py", line 4, in home_view
+    return render(request, "home.html")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 567, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 32: 'static', expected 'endblock'. Did you forget to register or load this tag?
+[2025-11-13 12:46:11,565] ERROR django.server "GET / HTTP/1.1" 500 186847
+[2025-11-13 12:46:18,992] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:46:19,001] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-13 12:46:19,393] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:46:19,400] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:46:19,400] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:46:19,421] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:46:19,421] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:46:19,427] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:46:19,427] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:46:56,446] INFO django.server "GET / HTTP/1.1" 200 17767
+[2025-11-13 12:46:56,470] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:46:56,475] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:46:56,479] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:46:56,482] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:46:56,485] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:46:56,487] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:47:00,502] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-13 12:47:30,680] INFO django.server "GET / HTTP/1.1" 200 17792
+[2025-11-13 12:47:31,470] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:47:31,470] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:47:31,479] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:47:31,479] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:47:31,485] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:47:31,485] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:47:33,197] INFO django.server "GET / HTTP/1.1" 200 17792
+[2025-11-13 12:47:33,216] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:47:33,218] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:47:33,218] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:47:33,220] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:47:33,221] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:47:33,224] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:47:33,225] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:47:33,225] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:47:33,227] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:47:33,228] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:47:33,234] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:47:33,234] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:47:33,234] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:47:33,234] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:47:33,234] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:47:33,237] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:47:33,238] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:47:33,238] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:47:35,243] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:47:35,243] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:47:35,243] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:47:35,249] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:47:35,249] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:47:35,255] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:47:35,255] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:47:35,733] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868
+[2025-11-13 12:47:47,686] INFO django.server "GET / HTTP/1.1" 200 17792
+[2025-11-13 12:47:47,707] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:47:47,707] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:47:47,714] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:47:47,715] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:47:47,721] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:47:47,721] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:47:49,457] INFO django.server "GET / HTTP/1.1" 200 17792
+[2025-11-13 12:47:49,470] INFO django.server "GET /static/css/swiper.css HTTP/1.1" 200 22256
+[2025-11-13 12:47:49,471] INFO django.server "GET /static/css/magnific-popup.css HTTP/1.1" 200 6951
+[2025-11-13 12:47:49,471] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 200 3054
+[2025-11-13 12:47:49,471] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 26954
+[2025-11-13 12:47:49,472] INFO django.server "GET /static/css/fontawesome-all.css HTTP/1.1" 200 70117
+[2025-11-13 12:47:49,474] INFO django.server "GET /static/img/features-icon-1.svg HTTP/1.1" 200 886
+[2025-11-13 12:47:49,475] INFO django.server "GET /static/img/header-smartphone.png HTTP/1.1" 200 61808
+[2025-11-13 12:47:49,475] INFO django.server "GET /static/img/features-icon-3.svg HTTP/1.1" 200 402
+[2025-11-13 12:47:49,476] INFO django.server "GET /static/img/features-icon-2.svg HTTP/1.1" 200 370
+[2025-11-13 12:47:49,477] INFO django.server "GET /static/js/jquery.easing.min.js HTTP/1.1" 200 5958
+[2025-11-13 12:47:49,478] INFO django.server "GET /static/js/jquery.min.js HTTP/1.1" 200 89476
+[2025-11-13 12:47:49,478] INFO django.server "GET /static/js/swiper.min.js HTTP/1.1" 200 125617
+[2025-11-13 12:47:49,479] INFO django.server "GET /static/js/scripts.js HTTP/1.1" 200 5319
+[2025-11-13 12:47:49,479] INFO django.server "GET /static/js/jquery.magnific-popup.js HTTP/1.1" 200 21680
+[2025-11-13 12:47:49,484] INFO django.server "GET /static/img/features-icon-5.svg HTTP/1.1" 200 462
+[2025-11-13 12:47:49,484] INFO django.server "GET /static/img/features-icon-4.svg HTTP/1.1" 200 877
+[2025-11-13 12:47:49,484] INFO django.server "GET /static/img/features-icon-6.svg HTTP/1.1" 200 553
+[2025-11-13 12:47:49,484] INFO django.server "GET /static/img/conclusion-smartphone.png HTTP/1.1" 200 71490
+[2025-11-13 12:47:51,334] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-13 12:47:51,334] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-13 12:47:51,334] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-13 12:47:51,350] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-13 12:47:51,350] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-13 12:47:51,357] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-13 12:47:51,358] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-13 12:47:51,743] WARNING django.server "GET /static/images/favicon.png HTTP/1.1" 404 1868

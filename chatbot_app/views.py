@@ -5,7 +5,7 @@ import json
 from django.shortcuts import render
 from django.http import JsonResponse, StreamingHttpResponse
 from django.contrib.auth.decorators import login_required
-from .rag_system import chatbot_system
+# from .rag_system import chatbot_system
 
 
 
