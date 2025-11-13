@@ -3682,3 +3682,10 @@ TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contr
 [2025-11-13 10:22:44,713] INFO django.server "GET /about/ HTTP/1.1" 200 6533
 [2025-11-13 10:32:33,205] INFO django.server "GET /about/ HTTP/1.1" 200 6533
 [2025-11-13 10:33:17,027] INFO django.utils.autoreload C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\chatbot_app\rag_system.py changed, reloading.
+[2025-11-13 10:33:35,379] INFO django.server "GET / HTTP/1.1" 200 4990
+[2025-11-13 10:33:38,226] INFO django.server "GET / HTTP/1.1" 200 4990
+[2025-11-13 10:33:41,384] WARNING django.server "GET /static/pavo/assets/js/main.js HTTP/1.1" 404 1880
+[2025-11-13 10:33:41,384] INFO django.server - Broken pipe from ('127.0.0.1', 60753)
+[2025-11-13 10:33:41,384] INFO django.server - Broken pipe from ('127.0.0.1', 60689)
+[2025-11-13 10:33:41,392] INFO django.server - Broken pipe from ('127.0.0.1', 60684)
+[2025-11-13 10:33:42,279] INFO django.utils.autoreload Watching for file changes with StatReloader
