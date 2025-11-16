@@ -8569,3 +8569,1013 @@ Traceback (most recent call last):
     raise e.__class__(
 TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D143DBB0>>.
 [2025-11-16 14:17:48,958] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 14:18:33,465] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 14:18:33,475] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 14:18:34,047] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-16 14:18:34,050] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:18:34,052] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:18:34,062] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:18:34,062] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:18:34,068] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:18:34,068] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:18:41,069] INFO django.server "GET /screening/breast/ HTTP/1.1" 200 7736
+[2025-11-16 14:18:41,086] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:18:41,086] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:18:41,093] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:18:41,093] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:18:41,103] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:18:41,103] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:18:44,632] ERROR django.request Internal Server Error: /screening/breast/calculator/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\screening_app\breast\views.py", line 428, in risk_calculator
+    return render(request, 'screening/breast/risk_calculator.html', {
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'dashboard' not found. 'dashboard' is not a valid view function or pattern name.
+[2025-11-16 14:18:44,639] ERROR django.server "GET /screening/breast/calculator/ HTTP/1.1" 500 204607
+[2025-11-16 14:18:46,523] INFO django.server "GET /screening/breast/assessments/new/ HTTP/1.1" 200 29649
+[2025-11-16 14:18:46,534] WARNING django.server "GET /static/css/breast_cancer_form_css.css HTTP/1.1" 404 1904
+[2025-11-16 14:18:46,544] WARNING django.server "GET /static/images/down-arrow.png HTTP/1.1" 404 1877
+[2025-11-16 14:18:46,556] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:18:46,556] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:18:46,564] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:18:46,564] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:18:46,570] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:18:46,570] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:18:51,518] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 14:18:51,524] INFO django.server "GET /login/signin/?next=/emr/my/ HTTP/1.1" 200 8311
+[2025-11-16 14:18:51,544] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:18:51,544] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:18:51,554] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:18:51,556] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:18:51,562] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:18:51,562] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:19:30,673] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 14:19:30,682] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 14:19:30,695] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:19:30,696] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:19:30,707] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:19:30,708] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:19:30,716] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:19:30,716] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:19:38,015] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-16 14:21:28,558] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 14:21:28,570] INFO django.server "GET /static/css/styles.css HTTP/1.1" 200 36172
+[2025-11-16 14:21:29,488] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-16 14:21:29,495] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:21:29,495] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:21:29,506] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:21:29,506] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:21:29,512] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:21:29,512] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:21:30,779] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 14:21:30,789] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 14:21:30,805] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:21:30,805] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:21:30,813] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:21:30,813] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:21:30,822] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:21:30,822] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:21:44,076] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D141AD50>>.
+[2025-11-16 14:21:44,085] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 14:22:00,498] WARNING django.request Not Found: /subscriptions
+[2025-11-16 14:22:00,499] WARNING django.server "GET /subscriptions HTTP/1.1" 404 3996
+[2025-11-16 14:22:03,748] WARNING django.request Not Found: /subscription
+[2025-11-16 14:22:03,748] WARNING django.server "GET /subscription HTTP/1.1" 404 3993
+[2025-11-16 14:22:22,143] WARNING django.request Not Found: /purchase/subscriptions.html
+[2025-11-16 14:22:22,144] WARNING django.server "GET /purchase/subscriptions.html HTTP/1.1" 404 5306
+[2025-11-16 14:23:00,084] WARNING django.request Not Found: /purchase/subscriptions.html
+[2025-11-16 14:23:00,085] WARNING django.server "GET /purchase/subscriptions.html HTTP/1.1" 404 5306
+[2025-11-16 14:23:03,383] INFO django.server "GET /purchase/subscriptions HTTP/1.1" 301 0
+[2025-11-16 14:23:03,402] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D1605910>>.
+[2025-11-16 14:23:03,404] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127240
+[2025-11-16 14:23:06,663] WARNING django.request Not Found: /purchase/subscription
+[2025-11-16 14:23:06,664] WARNING django.server "GET /purchase/subscription HTTP/1.1" 404 5288
+[2025-11-16 14:24:50,711] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 14:24:50,723] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 14:24:51,857] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 14:24:51,857] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 14:24:51,870] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 14:24:51,870] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 14:24:51,877] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 14:24:51,877] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 14:24:53,097] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D13ADE20>>.
+[2025-11-16 14:24:53,098] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 14:25:16,876] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D1758EF0>>.
+[2025-11-16 14:25:16,878] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 15:00:39,864] INFO django.server "GET /login/signin/?next=/purchase/ HTTP/1.1" 200 8317
+[2025-11-16 15:00:39,874] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 15:00:39,874] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 304 0
+[2025-11-16 15:00:40,499] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:00:40,502] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:00:40,513] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:00:40,513] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:00:40,519] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:00:40,519] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:00:44,454] INFO django.server "POST /login/signin/?next=/purchase/ HTTP/1.1" 200 9025
+[2025-11-16 15:00:44,476] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:00:44,476] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:00:44,481] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:00:44,483] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:00:44,490] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:00:44,490] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:00:46,875] INFO django.server "GET /login/register/?next=/purchase/ HTTP/1.1" 200 8970
+[2025-11-16 15:00:46,896] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:00:46,896] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:00:46,903] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:00:46,903] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:00:46,909] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:00:46,910] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:02,457] INFO django.server "POST /login/register/?next=/purchase/ HTTP/1.1" 200 9165
+[2025-11-16 15:01:02,477] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:01:02,477] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:01:02,483] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:01:02,483] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:01:02,493] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:01:02,493] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:10,331] INFO django.server "GET /login/register/?next=/login/register/%3Fnext%3D/purchase/ HTTP/1.1" 200 9052
+[2025-11-16 15:01:10,353] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:01:10,353] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:01:10,364] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:01:10,364] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:01:10,370] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:10,370] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:01:39,619] INFO django.server "POST /login/register/?next=/login/register/%3Fnext%3D/purchase/ HTTP/1.1" 200 9164
+[2025-11-16 15:01:39,639] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:01:39,639] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:01:39,646] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:01:39,646] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:01:39,655] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:01:39,655] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:52,811] INFO django.server "POST /login/register/?next=/login/register/%3Fnext%3D/purchase/ HTTP/1.1" 200 9164
+[2025-11-16 15:01:53,415] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:01:53,415] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:01:53,424] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:01:53,424] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:01:53,431] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:01:53,431] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:55,988] INFO django.server "GET /login/signin/?next=/login/register/%3Fnext%3D/login/register/%253Fnext%253D/purchase/ HTTP/1.1" 200 8493
+[2025-11-16 15:01:56,007] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:01:56,007] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:01:56,014] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:01:56,014] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:01:56,021] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:01:56,021] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:02:08,707] INFO django.server "POST /login/signin/?next=/login/register/%3Fnext%3D/login/register/%253Fnext%253D/purchase/ HTTP/1.1" 200 9201
+[2025-11-16 15:02:08,730] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:02:08,730] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:02:08,736] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:02:08,738] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:02:08,744] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:02:08,744] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:02:10,954] INFO django.server "GET /login/signin/?next=/login/signin/%3Fnext%3D/login/register/%253Fnext%253D/login/register/%25253Fnext%25253D/purchase/ HTTP/1.1" 200 8593
+[2025-11-16 15:02:10,974] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:02:10,974] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:02:10,981] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:02:10,981] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:02:10,988] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:02:10,988] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:02:20,988] INFO django.server "POST /login/signin/?next=/login/signin/%3Fnext%3D/login/register/%253Fnext%253D/login/register/%25253Fnext%25253D/purchase/ HTTP/1.1" 200 9303
+[2025-11-16 15:02:21,008] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:02:21,008] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:02:21,015] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:02:21,015] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:02:21,022] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:02:21,022] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:02:25,847] INFO django.server "POST /login/signin/?next=/login/signin/%3Fnext%3D/login/register/%253Fnext%253D/login/register/%25253Fnext%25253D/purchase/ HTTP/1.1" 200 9305
+[2025-11-16 15:02:25,868] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:02:25,868] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:02:25,874] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:02:25,874] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:02:25,881] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:02:25,881] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:04:51,365] INFO django.server "GET /login/signin/?next=/login/signin/%3Fnext%3D/login/signin/%253Fnext%253D/login/register/%25253Fnext%25253D/login/register/%2525253Fnext%2525253D/purchase/ HTTP/1.1" 200 8705
+[2025-11-16 15:04:51,377] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 15:04:51,904] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:04:51,905] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:04:51,918] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:04:51,918] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:04:51,925] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:04:51,925] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:04:52,236] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 15:04:52,251] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-16 15:04:52,257] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:04:52,257] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:04:52,267] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:04:52,267] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:04:52,274] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:04:52,274] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:04:53,990] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-16 15:10:27,007] INFO django.server "GET /login/register/?next=/ HTTP/1.1" 200 8943
+[2025-11-16 15:10:27,016] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 15:10:28,838] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:28,838] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:28,848] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:28,848] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:28,854] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:28,857] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:29,981] INFO django.server "GET /login/signin/?next=/login/register/%3Fnext%3D/ HTTP/1.1" 200 8372
+[2025-11-16 15:10:30,003] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:30,003] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:30,012] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:30,012] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:30,017] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:30,019] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:30,777] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:10:30,798] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:30,798] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:30,805] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:30,805] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:30,812] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:30,812] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:31,366] INFO django.server "GET /screening/breast/ HTTP/1.1" 200 7736
+[2025-11-16 15:10:31,388] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:31,388] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:31,393] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:31,397] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:31,404] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:31,404] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:32,003] INFO django.server "GET /chat/ HTTP/1.1" 200 8797
+[2025-11-16 15:10:32,013] INFO django.server "GET /static/js/chat.js HTTP/1.1" 304 0
+[2025-11-16 15:10:32,016] WARNING django.server "GET /static/images/down-arrow.png HTTP/1.1" 404 1877
+[2025-11-16 15:10:32,032] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:32,032] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:32,038] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:32,038] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:32,045] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:32,045] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:32,738] INFO django.server "GET /models/ HTTP/1.1" 200 7710
+[2025-11-16 15:10:32,762] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:32,762] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:32,769] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:32,769] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:32,777] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:32,778] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:33,332] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:10:33,337] INFO django.server "GET /login/signin/?next=/emr/my/ HTTP/1.1" 200 8311
+[2025-11-16 15:10:33,358] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:33,358] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:33,364] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:33,364] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:33,373] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:33,373] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:34,693] INFO django.server "GET /login/signin/?next=/login/signin/%3Fnext%3D/emr/my/ HTTP/1.1" 200 8387
+[2025-11-16 15:10:34,717] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:34,717] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:34,724] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:34,727] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:34,729] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:34,731] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:35,154] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 15:10:35,180] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:35,180] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:35,190] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:35,190] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:35,199] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:35,199] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:36,359] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:10:36,380] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:36,380] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:36,389] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:36,389] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:36,397] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:36,397] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:37,845] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D13AC590>>.
+[2025-11-16 15:10:37,848] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 15:10:39,691] INFO django.server "GET /about/ HTTP/1.1" 200 11075
+[2025-11-16 15:10:39,762] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:39,762] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:39,769] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:39,769] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:39,777] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:39,777] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:48,511] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:10:48,519] INFO django.server "GET /login/signin/?next=/emr/my/ HTTP/1.1" 200 8311
+[2025-11-16 15:10:48,540] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:48,540] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:48,546] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:48,548] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:48,556] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:48,556] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:51,490] INFO django.server "GET /models/ HTTP/1.1" 200 7710
+[2025-11-16 15:10:51,508] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:51,508] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:51,518] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:51,518] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:51,526] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:51,526] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:52,030] INFO django.server "GET /screening/breast/ HTTP/1.1" 200 7736
+[2025-11-16 15:10:52,049] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:52,049] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:52,056] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:52,056] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:52,063] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:52,063] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:52,497] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:10:52,517] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:52,517] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:52,525] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:52,525] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:52,532] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:52,532] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:53,063] INFO django.server "GET /contact/ HTTP/1.1" 200 9440
+[2025-11-16 15:10:53,086] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:53,086] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:53,097] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:53,097] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:53,107] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:53,107] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:53,731] INFO django.server "GET /login/register/?next=/contact/ HTTP/1.1" 200 8967
+[2025-11-16 15:10:53,758] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:53,758] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:53,765] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:53,765] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:53,774] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:10:53,774] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:56,464] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:10:56,482] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:10:56,485] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:10:56,491] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:10:56,491] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:10:56,498] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:10:56,498] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:12,154] INFO django.server "GET /purchase/ HTTP/1.1" 200 8220
+[2025-11-16 15:11:12,174] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:12,174] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:12,182] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:12,182] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:12,192] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:12,192] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:11:13,620] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D1758AD0>>.
+[2025-11-16 15:11:13,623] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 15:11:17,057] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x00000282D15E3AA0>>.
+[2025-11-16 15:11:17,058] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127400
+[2025-11-16 15:11:28,462] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:11:28,481] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:28,481] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:28,489] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:28,489] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:28,496] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:11:28,496] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:31,019] INFO django.server "GET /purchase/ HTTP/1.1" 200 8755
+[2025-11-16 15:11:31,461] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:31,461] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:31,472] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:31,472] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:31,478] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:11:31,478] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:33,109] INFO django.server "GET /chat/ HTTP/1.1" 200 8797
+[2025-11-16 15:11:33,127] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:33,127] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:33,133] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:33,133] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:33,140] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:33,141] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:11:33,886] INFO django.server "GET /screening/breast/ HTTP/1.1" 200 7736
+[2025-11-16 15:11:33,903] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:33,903] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:33,910] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:33,910] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:33,919] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:11:33,919] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:34,419] INFO django.server "GET /screening/breast/ HTTP/1.1" 200 7736
+[2025-11-16 15:11:34,436] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:11:34,436] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:11:34,442] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:11:34,443] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:11:34,450] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:11:34,450] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:12:49,007] INFO django.server "GET /admin/ HTTP/1.1" 302 0
+[2025-11-16 15:12:49,025] INFO django.server "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4176
+[2025-11-16 15:12:49,038] INFO django.server "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[2025-11-16 15:12:49,039] INFO django.server "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+[2025-11-16 15:12:49,040] INFO django.server "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[2025-11-16 15:12:49,040] INFO django.server "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+[2025-11-16 15:12:49,040] INFO django.server "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[2025-11-16 15:12:49,040] INFO django.server "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+[2025-11-16 15:12:49,050] INFO django.server "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[2025-11-16 15:12:52,900] INFO django.server "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4358
+[2025-11-16 15:12:55,746] INFO django.server "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4348
+[2025-11-16 15:12:56,856] INFO django.server "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4348
+[2025-11-16 15:15:55,675] INFO django.utils.autoreload Watching for file changes with StatReloader
+[2025-11-16 15:16:00,209] INFO django.server "GET / HTTP/1.1" 200 18056
+[2025-11-16 15:16:00,220] INFO django.server "GET /static/css/styles.css HTTP/1.1" 304 0
+[2025-11-16 15:16:00,472] WARNING django.server "GET /static/images/conclusion-background.jpg HTTP/1.1" 404 1910
+[2025-11-16 15:16:00,512] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:00,512] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:00,529] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:00,529] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:00,535] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:16:00,536] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:04,307] INFO django.server "GET /login/signin/?next=/ HTTP/1.1" 200 8290
+[2025-11-16 15:16:04,328] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:04,328] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:04,332] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:04,335] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:04,337] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:16:04,340] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:06,778] INFO django.server "POST /login/signin/?next=/ HTTP/1.1" 302 0
+[2025-11-16 15:16:06,783] INFO django.server "GET / HTTP/1.1" 200 18231
+[2025-11-16 15:16:06,807] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:06,807] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:06,816] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:06,818] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:06,825] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:06,825] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:16:12,603] WARNING django.server "GET /static/images/up-arrow.png HTTP/1.1" 404 1871
+[2025-11-16 15:16:14,847] INFO django.server "GET /purchase/ HTTP/1.1" 200 8533
+[2025-11-16 15:16:14,867] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:14,867] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:14,883] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:14,883] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:14,889] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:16:14,890] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:16,634] INFO django.server "GET /purchase/subscriptions/ HTTP/1.1" 200 7794
+[2025-11-16 15:16:16,651] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:16,656] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:16,659] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:16,668] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:16,668] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:16:16,672] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:32,426] INFO django.server "GET /purchase/subscriptions/ HTTP/1.1" 200 7794
+[2025-11-16 15:16:32,446] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:16:32,446] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:16:32,453] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:16:32,453] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:16:32,458] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:16:32,460] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:17:06,060] WARNING django.request Not Found: /purchase/success
+[2025-11-16 15:17:06,061] WARNING django.server "GET /purchase/success HTTP/1.1" 404 5273
+[2025-11-16 15:17:09,146] INFO django.server "GET /purchase/ HTTP/1.1" 200 8533
+[2025-11-16 15:17:09,159] INFO django.server "GET /static/img/logo.svg HTTP/1.1" 304 0
+[2025-11-16 15:17:09,468] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:17:09,468] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:17:09,477] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:17:09,477] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:17:09,484] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:17:09,484] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:17:17,866] INFO django.server "GET /purchase/subscriptions/ HTTP/1.1" 200 7794
+[2025-11-16 15:17:17,888] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:17:17,888] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:17:17,894] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:17:17,897] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:17:17,899] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:17:17,903] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:17:39,665] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x000001DDF74A6600>>.
+[2025-11-16 15:17:39,669] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127106
+[2025-11-16 15:17:39,792] WARNING django.request Not Found: /favicon.ico
+[2025-11-16 15:17:39,792] WARNING django.server "GET /favicon.ico HTTP/1.1" 404 3990
+[2025-11-16 15:17:42,168] ERROR django.request Internal Server Error: /purchase/subscriptions/
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2128, in get_prep_value
+    return int(value)
+           ^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'SimpleLazyObject'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\Documents\GitHub\nixo_health_webplatform\purchase_app\views.py", line 33, in subscriptions
+    subs = Subscription.objects.filter(user=request.user).select_related("price","price__product")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1491, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1509, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\query.py", line 1516, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1643, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1675, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1585, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\sql\query.py", line 1412, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bahareh\AppData\Roaming\Python\Python312\site-packages\django\db\models\fields\__init__.py", line 2130, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <SimpleLazyObject: <django.contrib.auth.models.AnonymousUser object at 0x000001DDF775D5E0>>.
+[2025-11-16 15:17:42,170] ERROR django.server "GET /purchase/subscriptions/ HTTP/1.1" 500 127106
+[2025-11-16 15:17:59,295] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:17:59,319] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:17:59,338] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:17:59,338] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:17:59,345] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:17:59,345] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:17:59,352] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:17:59,352] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:01,408] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:01,414] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:01,435] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:01,435] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:01,442] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:01,442] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:01,451] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:01,451] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,126] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:02,132] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:02,151] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,151] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:02,158] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,158] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,163] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,166] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,361] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:02,367] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:02,387] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,387] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:02,393] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,393] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,402] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,402] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,524] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:02,529] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:02,552] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,552] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:02,558] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,560] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,569] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,569] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,682] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:02,688] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:02,707] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,707] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:02,715] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,715] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,722] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,722] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,840] INFO django.server "GET /emr/ HTTP/1.1" 302 0
+[2025-11-16 15:18:02,849] INFO django.server "GET /emr/my/ HTTP/1.1" 200 7487
+[2025-11-16 15:18:02,869] WARNING django.server "GET /static/webfonts/fa-solid-900.woff2 HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,869] WARNING django.server "GET /static/webfonts/fa-brands-400.woff2 HTTP/1.1" 404 1898
+[2025-11-16 15:18:02,876] WARNING django.server "GET /static/webfonts/fa-solid-900.woff HTTP/1.1" 404 1892
+[2025-11-16 15:18:02,876] WARNING django.server "GET /static/webfonts/fa-brands-400.woff HTTP/1.1" 404 1895
+[2025-11-16 15:18:02,884] WARNING django.server "GET /static/webfonts/fa-solid-900.ttf HTTP/1.1" 404 1889
+[2025-11-16 15:18:02,885] WARNING django.server "GET /static/webfonts/fa-brands-400.ttf HTTP/1.1" 404 1892

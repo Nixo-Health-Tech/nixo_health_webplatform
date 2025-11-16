@@ -1595,3 +1595,130 @@ a:hover.back-to-top {
 
 
 
+/* ---------- Purchase pages ---------- */
+
+.purchase-page {
+    direction: rtl;
+    text-align: right;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+.purchase-layout {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.purchase-header {
+    max-width: 900px;
+    margin: 0 auto 2rem;
+}
+
+.purchase-header h1 {
+    font-size: 2rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+/* سکشن‌ها مثل کارت */
+
+.purchase-section {
+    margin-bottom: 1.75rem;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 1.75rem 1.5rem;
+    border: 1px solid #e5e8ef;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.03);
+}
+
+.purchase-section h1,
+.purchase-section h2 {
+    margin-bottom: 0.9rem;
+}
+
+.purchase-section p {
+    line-height: 1.9;
+    margin-bottom: 0.75rem;
+}
+
+/* آخرین سکشن کمی فاصله بیشتر از پایین */
+
+.purchase-section--last {
+    margin-bottom: 0;
+}
+
+/* لیست‌ها */
+
+.purchase-list {
+    margin: 0.5rem 0 0;
+    padding-right: 1.1rem;
+    list-style: disc;
+}
+
+.purchase-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* لینک‌های داخل purchase */
+
+.purchase-link {
+    color: #594cda;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.purchase-link:hover {
+    text-decoration: underline;
+}
+
+/* جدول اشتراک‌ها */
+
+.purchase-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.purchase-table th,
+.purchase-table td {
+    padding: 0.6rem 0.5rem;
+    border-bottom: 1px solid #e3e7ef;
+}
+
+.purchase-table th {
+    text-align: right;
+    font-weight: 700;
+    background-color: #f7fbff;
+}
+
+.purchase-table tr:last-child td {
+    border-bottom: none;
+}
+
+.purchase-table-button {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #eb427e;
+    background-color: #eb427e;
+    color: #ffffff;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.purchase-table-button:hover {
+    background-color: transparent;
+    color: #eb427e;
+}
+
+/* فرم تأیید خرید */
+
+.purchase-form {
+    margin-top: 1rem;
+}
+
+/* سکشن‌های وسط‌چین مثل success و cancel */
+
+.purchase-section--center {
+    text-align: center;
+}
