@@ -4,6 +4,12 @@
 <link rel="stylesheet" href="{% static 'css/swiper.css' %}">
 <link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
 <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.2/Vazirmatn-font-face.css">
+<style>
+    body {
+        font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+</style>
 <!DOCTYPE html>
 <html lang="{{ request.LANGUAGE_CODE|default:'fa' }}">
 <head>
@@ -56,13 +62,32 @@
     <!-- Navigation (از Pavo، ولی وصل شده به URLهای تو) -->
    <nav class="navbar navbar-pavo fixed-top">
     <div class="container sm:px-4 md:px-8 flex flex-wrap items-center justify-between md:flex-nowrap">
-
-
-            <!-- Logo -->
-            <a class="inline-block mr-4 py-0.5 text-xl whitespace-nowrap hover:no-underline focus:no-underline"
+      <!-- Logo -->
+            <a class="inline-block  py-0.5 text-xl whitespace-nowrap hover:no-underline focus:no-underline"
                href="{{ home_url|default:'/' }}">
-                <img src="{% static 'img/logo.svg' %}" alt="پلتفرم سلامت نسل آینده" class="h-8" />
+                <img src="{% static 'img/logo.svg' %}" alt="پلتفرم سلامت نسل آینده" class="h-8 md:h-8" />
             </a>
+   <!-- Login / User -->
+                <span class="block lg:ml-3.5 mt-3 lg:mt-0">
+                    {% if request.user.is_authenticated %}
+                        <span class="text-sm text-gray-100 ml-2">
+                            سلام، {{ request.user.full_name|default:request.user.phone_number }}
+                        </span>
+                        <a class="btn-solid-sm" href="{{ logout_url|default:'/login/logout/' }}">خروج</a>
+                    {% else %}
+                        {% with current=request.get_full_path|default:request.path %}
+                            <a class="btn-solid-sm mr-2"
+                               href="{{ login_url|default:'/login/signin/' }}?next={{ current|urlencode }}">
+                                ورود
+                            </a>
+                            <a class="btn-outline-sm"
+                               href="{{ register_url|default:'/login/register/' }}?next={{ current|urlencode }}">
+                                ثبت‌نام
+                            </a>
+                        {% endwith %}
+                    {% endif %}
+                </span>
+      
 
             <!-- Toggler -->
             <button class="background-transparent rounded text-xl leading-none hover:no-underline focus:no-underline lg:hidden lg:text-gray-400"
@@ -72,7 +97,7 @@
 
             <!-- Menu -->
             <div class="navbar-collapse offcanvas-collapse lg:flex lg:flex-grow lg:items-center" id="navbarsExampleDefault">
-                <ul class="menu-rtl pl-0 mt-3 mb-2 ml-auto flex flex-col list-none lg:mt-0 lg:mb-0 lg:flex-row">
+                <ul class="menu-rtl pl-0 mt-3 mb-2  flex flex-col list-none lg:mt-0 lg:mb-0 lg:flex-row">
 
                     <li>
                         <a class="nav-link page-scroll" href="{{ home_url|default:'/' }}">خانه</a>
@@ -100,29 +125,12 @@
                     </li>
                 </ul>
 
-                <!-- Login / User -->
-                <span class="block lg:ml-3.5 mt-3 lg:mt-0">
-                    {% if request.user.is_authenticated %}
-                        <span class="text-sm text-gray-100 ml-2">
-                            سلام، {{ request.user.full_name|default:request.user.phone_number }}
-                        </span>
-                        <a class="btn-solid-sm" href="{{ logout_url|default:'/login/logout/' }}">خروج</a>
-                    {% else %}
-                        {% with current=request.get_full_path|default:request.path %}
-                            <a class="btn-solid-sm mr-2"
-                               href="{{ login_url|default:'/login/signin/' }}?next={{ current|urlencode }}">
-                                ورود
-                            </a>
-                            <a class="btn-outline-sm"
-                               href="{{ register_url|default:'/login/register/' }}?next={{ current|urlencode }}">
-                                ثبت‌نام
-                            </a>
-                        {% endwith %}
-                    {% endif %}
-                </span>
+
             </div>
         </div>
+                         
     </nav>
+
     <!-- end of navigation -->
 
     {# پیام‌ها (flash messages) #}

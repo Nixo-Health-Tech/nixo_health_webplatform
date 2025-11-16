@@ -416,8 +416,8 @@ input[type="checkbox"] {
 
 .navbar {
     position: relative;
-    background-color: #f1f9fc;
-    padding: 0.5rem 1rem;
+ background: #c5eaf9;
+     padding: 0.5rem 1rem;
     flex-flow: row wrap;
     justify-content: space-between;
     align-items: center;
@@ -573,7 +573,7 @@ input[type="checkbox"] {
 /*    Header     */
 /*****************/
 .header {
-    background: linear-gradient(rgba(197, 234, 249, 1), rgba(255, 255, 255, 1));
+    background: linear-gradient(rgb(197, 234, 249), rgba(255, 255, 255, 1));
 }
 
 /********************/
@@ -1218,7 +1218,6 @@ a:hover.back-to-top {
 }
 /* end of min-width 1200px */
 
-
  .navbar .menu-rtl {
         direction: rtl;
         text-align: right;
@@ -1229,3 +1228,370 @@ a:hover.back-to-top {
         margin-right: 0;
         margin-left: 0.6rem; /* اگر زیاد بود کنش کن مثلاً 0.75rem */
     }
+
+/* ---------- صفحه درباره ---------- */
+
+.about-page {
+    direction: rtl;
+    text-align: right;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+/* Header */
+.about-header {
+    max-width: 760px;
+    margin: 0 auto 3rem;
+}
+
+.about-kicker {
+    color: #594cda;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+}
+
+.about-title {
+    font-size: 2.2rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+    color: #252c38;
+}
+
+.about-title span {
+    color: #594cda;
+}
+
+.about-intro {
+    color: #6b747b;
+    line-height: 1.9;
+}
+
+/* Layout */
+.about-layout {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-section {
+    margin-bottom: 1.8rem;
+}
+
+/* Card */
+.about-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.7rem 1.4rem;
+    border: 1px solid #e5e8ef;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.03);
+}
+
+.about-card h2 {
+    color: #252c38;
+    font-size: 1.3rem;
+    margin-bottom: .8rem;
+}
+
+.about-card p {
+    color: #6b747b;
+    line-height: 1.85;
+}
+
+/* Variants */
+.about-card--primary {
+    border-top: 4px solid #594cda;
+}
+
+.about-card--primary-bottom {
+    border-bottom: 4px solid #594cda;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+
+/* Lists */
+.about-list {
+    margin: 0;
+    padding-right: 1.1rem;
+    list-style: disc;
+}
+
+.about-list li {
+    margin-bottom: .5rem;
+}
+
+/* Team */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.team-member {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    border: 1px solid #e0e6f1;
+}
+
+.team-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #eef3ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #594cda;
+    margin-bottom: .5rem;
+}
+
+.team-role {
+    font-size: .9rem;
+    color: #6b747b;
+}
+
+/* CTA */
+.about-card--cta .btn-solid-reg {
+    margin-top: 0.8rem;
+}
+
+.about-header.clean {
+    text-align: right;
+    padding-bottom: 2.5rem;
+    margin-bottom: 2rem;
+    /* border-bottom: 1px solid #e3e7ef; */
+}
+
+.about-header.clean .about-kicker {
+    color: #594cda;
+    font-size: .9rem;
+    font-weight: 600;
+    margin-bottom: .4rem;
+}
+
+.about-header.clean .about-title {
+    font-size: 2rem;
+    color: #252c38;
+    margin-bottom: .8rem;
+}
+
+.about-header.clean .about-title span {
+    color:  #252c38;
+;
+}
+
+.about-header.clean .about-intro {
+    color: #6b747b;
+    line-height: 1.85;
+    font-size: 1rem;
+    margin-top: .5rem;
+}
+
+
+/* ---------- صفحه تماس با ما ---------- */
+
+.contact-container {
+    direction: rtl;
+    text-align: right;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 6rem 1.5rem 3rem;
+}
+
+.contact-container h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #252c38;
+}
+
+.contact-intro {
+    color: #6b747b;
+    line-height: 1.9;
+    max-width: 680px;
+    font-size: 0.98rem;
+}
+
+/* گرید دو ستونه فرم + اطلاعات تماس */
+.contact-grid {
+    margin-top: 2.2rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.contact-form,
+.contact-info {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 1.7rem 1.6rem;
+    border: 1px solid #e5e8ef;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.03);
+}
+
+.contact-form h3,
+.contact-info h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #252c38;
+}
+
+/* فرم */
+.contact-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    color: #252c38;
+    font-weight: 600;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #d0d5e2;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9rem;
+    color: #252c38;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #594cda;
+    box-shadow: 0 0 0 2px rgba(89, 76, 218, 0.12);
+}
+
+/* دکمه ارسال */
+.submit-button {
+    display: inline-block;
+    border-radius: 999px;
+    border: 1px solid #594cda;
+    background-color: #594cda;
+    color: #ffffff;
+    padding: 0.7rem 1.8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.submit-button:hover {
+    background-color: transparent;
+    color: #594cda;
+}
+
+/* اطلاعات تماس */
+.contact-info ul {
+    list-style: none;
+    margin: 0.5rem 0 0;
+    padding-right: 0;
+}
+
+.contact-info li {
+    margin-bottom: 0.6rem;
+    color: #6b747b;
+    font-size: 0.92rem;
+}
+
+.contact-info i {
+    margin-left: 0.35rem;
+    color: #594cda;
+}
+
+/* پیام‌های Django messages */
+.messages {
+    margin-bottom: 1.5rem;
+}
+
+.custom-alert {
+    border-radius: 10px;
+    padding: 0.7rem 0.9rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    font-size: 0.88rem;
+    margin-bottom: 0.5rem;
+}
+
+.custom-alert .alert-icon {
+    font-size: 1.1rem;
+    margin-top: 1px;
+}
+
+.custom-alert .alert-text {
+    line-height: 1.6;
+}
+
+/* انواع پیام‌ها */
+.alert-success {
+    background-color: #e6f7f0;
+    border-right: 4px solid #20a070;
+    color: #145c3f;
+}
+
+.alert-error,
+.alert-danger {
+    background-color: #fde8e8;
+    border-right: 4px solid #e02424;
+    color: #7b1c1c;
+}
+
+.alert-warning {
+    background-color: #fff8e6;
+    border-right: 4px solid #f59e0b;
+    color: #92400e;
+}
+
+.alert-info {
+    background-color: #e0f2ff;
+    border-right: 4px solid #3b82f6;
+    color: #1e40af;
+}
+
+/* رسپانسیو */
+@media (min-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1.4fr 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-container {
+        padding-top: 5.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .contact-form,
+    .contact-info {
+        padding: 1.4rem 1.3rem;
+    }
+}
+
+
+
+/* روی دسکتاپ کمی ارتفاع navbar رو بیشتر کن که به منو فشار نیاد */
+@media (min-width: 1200px) {
+    .navbar {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        align-items: center;
+    }
+}
+
+
+
+
+
+
